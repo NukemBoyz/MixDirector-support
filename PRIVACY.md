@@ -1,9 +1,9 @@
 # MixDirector privacy policy
 
-Effective date: December 16, 2026
+Effective date: December 20, 2026
 
 MixDirector is an audio mixer for Windows made by ND Tech. This policy covers the MixDirector program for Windows
-and the MixDirector Pro touch apps that control it.
+from the Microsoft Store.
 
 ## What MixDirector does not do
 
@@ -17,29 +17,24 @@ and the MixDirector Pro touch apps that control it.
 
 - **Settings** (your channels, outputs, buttons, camera presets, layout) are saved in a settings folder on your PC.
   They never leave it unless you make a backup file yourself.
-- **Paired devices.** When you pair a phone, tablet or console with the 6-digit code, MixDirector keeps a key for
-  that device so it can reconnect. You can forget a device in Settings → Remote & consoles at any time.
 - **OBS password.** If you connect MixDirector to OBS Studio, the OBS WebSocket password is stored encrypted with
   Windows' own data protection for your Windows account.
 - **Logs** about audio devices and errors are written to the settings folder to help with troubleshooting. They
   stay on your PC.
 - **Support bundle.** Settings → Health & diagnostics can save a support file on your PC. It holds numbers about audio
-  performance and hashed device tags, not names, addresses, pairing data or settings files. It is shared only if
+  performance and hashed device tags, not names, addresses or settings files. It is shared only if
   you send it to someone yourself.
 
 ## Network connections
 
 MixDirector connects only where you set it up to:
 
-- devices on your local network that you pair with it (MixDirector Pro, a browser remote). While remote control is
-  on, MixDirector also answers MixDirector Pro devices that search the local network, so they can find this PC;
-  nothing is controlled until a device is paired;
 - programs and devices whose address you enter: OBS Studio (OBS WebSocket), Bitfocus Companion, OBSBOT Center,
   a Q-SYS Core;
 - OBS on the same PC, through the "OBS feed" output, which is served only on this PC (127.0.0.1).
 
-What passes over these connections is mixer control: channel names, levels, mutes, meter readings, button
-states and camera commands. Audio is not sent to paired devices.
+What passes over these connections is control: scene names, recording and streaming states, button presses and
+camera commands. MixDirector takes no connections from other devices on your network.
 
 ## Microphone
 
