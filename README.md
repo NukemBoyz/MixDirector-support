@@ -2,6 +2,7 @@
 
 MixDirector is an audio mixer for Windows by ND Tech, available from the Microsoft Store.
 
+- **Manual:** [MANUAL.md](MANUAL.md): set it up step by step, with pictures, and every feature in detail
 - **Virtual audio cables:** [do you need one, and which?](#virtual-audio-cables)
 - **Privacy policy:** [PRIVACY.md](PRIVACY.md)
 - **Help or a problem to report:** [open an issue](https://github.com/NukemBoyz/MixDirector-support/issues).

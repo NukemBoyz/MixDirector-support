@@ -1,6 +1,6 @@
 # MixDirector privacy policy
 
-Effective date: December 20, 2026
+Effective date: December 22, 2026
 
 MixDirector is an audio mixer for Windows made by ND Tech. This policy covers the MixDirector program for Windows
 from the Microsoft Store.
@@ -19,27 +19,35 @@ from the Microsoft Store.
   They never leave it unless you make a backup file yourself.
 - **OBS password.** If you connect MixDirector to OBS Studio, the OBS WebSocket password is stored encrypted with
   Windows' own data protection for your Windows account.
-- **Logs** about audio devices and errors are written to the settings folder to help with troubleshooting. They
-  stay on your PC.
+- **Logs** about audio and errors are written to the settings folder to help with troubleshooting. They can name your
+  audio devices, cameras, channels, apps and the addresses you entered. They stay on your PC.
 - **Support bundle.** Settings → Health & diagnostics can save a support file on your PC. It holds numbers about audio
-  performance and hashed device tags, not names, addresses or settings files. It is shared only if
+  performance, your routing and hashed device tags, not names, addresses or settings files. It is shared only if
   you send it to someone yourself.
+- **Copy diagnostics and performance recordings.** These are made only when you ask for them, and stay on your PC. They do
+  name things: your outputs, cameras, some apps and network addresses, and a recording also names your PC and its busiest
+  programs. Look through them before you share them.
 
 ## Network connections
 
 MixDirector connects only where you set it up to:
 
-- programs and devices whose address you enter: OBS Studio (OBS WebSocket), Bitfocus Companion, OBSBOT Center,
-  a Q-SYS Core;
-- OBS on the same PC, through the "OBS feed" output, which is served only on this PC (127.0.0.1).
+- programs and devices whose address you enter: OBS Studio (OBS WebSocket), Bitfocus Companion, a Q-SYS Core. What
+  passes is control: scene names, recording and streaming states, button presses, camera commands and, for the card-game
+  overlay, the player names you typed;
+- OBS on the same PC, through the "OBS feed" output. This one carries sound: the mix you send to that output. It is
+  offered only on this PC (127.0.0.1) and refuses web pages, but any program running on this PC could read it, as it could
+  record any other sound on the PC. It is on while an output is set to **OBS feed**; choose another device for that output
+  to switch it off.
 
-What passes over these connections is control: scene names, recording and streaming states, button presses and
-camera commands. MixDirector takes no connections from other devices on your network.
+MixDirector takes no connections from other devices on your network.
 
 ## Microphone
 
-MixDirector uses a microphone only when you add it as a channel. Windows asks for, and can withdraw, permission
-in Settings → Privacy & security → Microphone.
+The first time MixDirector starts, it puts your default microphone on the first channel and sends it to the "OBS feed"
+output, so it is ready for OBS. You don't hear it, and it stays inside your PC: it is only heard where a program on this PC, normally OBS, reads that
+output. Remove or change that channel at any time. After that, MixDirector uses only the microphones you add. You can switch off microphone access for desktop
+programs in Windows' Settings → Privacy & security → Microphone.
 
 ## Children
 
